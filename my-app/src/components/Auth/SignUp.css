@@ -1,0 +1,65 @@
+.signup-container {
+    min-height: 100vh;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-lg);
+}
+
+.signup-card {
+    background-color: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-2xl);
+    width: 100%;
+    max-width: 450px;
+}
+
+.signup-title {
+    font-size: var(--font-2xl);
+    font-weight: bold;
+    margin-bottom: var(--spacing-xl);
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.signup-footer {
+    text-align: center;
+    font-size: var(--font-sm);
+    margin-top: var(--spacing-md);
+}
+
+.signup-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: var(--font-sm);
+    padding: 0;
+}
+
+.signup-link:hover {
+    text-decoration: underline;
+}
+
+select.input {
+    cursor: pointer;
+}
+
+.error-message {
+    background-color: #fee;
+    color: var(--danger-color);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--danger-color);
+    font-size: var(--font-sm);
+    text-align: center;
+}
